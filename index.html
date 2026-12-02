@@ -1,0 +1,727 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Estatística Aplicada na Prática: conceitos, fórmulas e exercícios resolvidos passo a passo.">
+  <title>Estatística Aplicada na Prática | Guia Completo</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topo" id="inicio">
+    <nav class="navegacao container" aria-label="Navegação principal">
+      <a class="marca" href="#inicio"><span class="marca-icone">Σ</span> Estatística<span>Aplicada</span></a>
+      <div class="menu">
+        <a href="#desafio">Desafio</a>
+        <a href="#sobre">Visão Geral</a>
+        <a href="#indice">Tópicos</a>
+        <a href="#topico-01">Conteúdo Prático</a>
+        <a href="#referencias">Referências</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-conteudo">
+        <div class="hero-texto">
+          <span class="etiqueta">DADOS • MÉTODOS • PROBABILIDADE</span>
+          <h1>Estatística Aplicada na <span>Prática.</span></h1>
+          <p>Estatística ajuda a entender dados: resumir uma tabela extensa, verificar se duas variáveis estão relacionadas e calcular a chance de um evento acontecer. Cada tópico explica o conceito, apresenta a fórmula e resolve um exercício do começo ao fim.</p>
+          <a class="botao" href="#indice">Seguir trilha de estudo <span aria-hidden="true">→</span></a>
+        </div>
+        <div class="hero-visual" aria-label="Ilustração de distribuição de frequências das notas">
+          <div class="grafico-card">
+            <div class="grafico-topo">
+              <div><span class="ponto"></span><span class="ponto"></span><span class="ponto"></span></div>
+              <span>EXEMPLO • 30 AVALIAÇÕES</span>
+            </div>
+            <div class="grafico-titulo">Distribuição de frequências (f<sub>i</sub>)</div>
+            <div class="grafico-barras">
+              <div class="barra-grupo"><div class="barra" style="height: 28%"></div><small>21|—34</small></div>
+              <div class="barra-grupo"><div class="barra" style="height: 10%"></div><small>34|—47</small></div>
+              <div class="barra-grupo"><div class="barra" style="height: 75%"></div><small>47|—60</small></div>
+              <div class="barra-grupo"><div class="barra barra-destaque" style="height: 95%"></div><small>60|—73</small></div>
+              <div class="barra-grupo"><div class="barra" style="height: 48%"></div><small>73|—86</small></div>
+              <div class="barra-grupo"><div class="barra" style="height: 28%"></div><small>86|—99</small></div>
+            </div>
+            <div class="grafico-legenda"><span></span> Concentração de 33,3% das notas entre 60 e 73 pontos</div>
+          </div>
+          <div class="selo">Σ</div>
+        </div>
+      </div>
+      <div class="hero-onda"></div>
+    </section>
+
+    <section class="introducao secao container" id="sobre">
+      <div class="titulo-secao">
+        <span class="sobretitulo">COMO ESTUDAR</span>
+        <h2>Teoria, fórmulas e resolução passo a passo</h2>
+      </div>
+      <p class="texto-intro">Vale seguir os 9 tópicos na ordem, porque cada assunto utiliza os conceitos e tabelas construídos anteriormente.</p>
+      <div class="destaques">
+        <article class="destaque">
+          <div class="icone">▤</div>
+          <h3>Estatística Descritiva</h3>
+          <p>Organização em classes pela regra de Sturges, gráficos e medidas de posição e dispersão.</p>
+        </article>
+        <article class="destaque">
+          <div class="icone">↗</div>
+          <h3>Relação entre Variáveis</h3>
+          <p>Correlação linear de Pearson (r) e ajuste de reta de regressão para previsões.</p>
+        </article>
+        <article class="destaque">
+          <div class="icone">%</div>
+          <h3>Probabilidade e Modelos</h3>
+          <p>Eventos, variáveis aleatórias discretas e distribuições Binomial, Poisson e Normal.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="conteudos secao" id="indice">
+      <div class="container">
+        <div class="titulo-secao centralizado">
+          <span class="sobretitulo">SUMÁRIO DO MATERIAL</span>
+          <h2>Os 9 tópicos do guia</h2>
+          <p>Clique em qualquer cartão para ir direto à explicação, fórmulas e exercício resolvido.</p>
+        </div>
+        <div class="grade-conteudos">
+          <a class="card-conteudo" href="#topico-01">
+            <span class="numero">01</span><div class="card-icone">▤</div>
+            <h3>Distribuição de frequências (Sturges)</h3>
+            <p>Amplitude total, número de classes k, largura h e montagem de tabelas completas.</p>
+          </a>
+          <a class="card-conteudo" href="#topico-02">
+            <span class="numero">02</span><div class="card-icone">▥</div>
+            <h3>Histograma e polígono de frequências</h3>
+            <p>Representação visual das classes contínuas e fechamento do polígono no eixo.</p>
+          </a>
+          <a class="card-conteudo" href="#topico-03">
+            <span class="numero">03</span><div class="card-icone">x̄</div>
+            <h3>Média, variância, desvio-padrão e CV</h3>
+            <p>Cálculos para dados agrupados em classes e classificação da dispersão relativa.</p>
+          </a>
+          <a class="card-conteudo" href="#topico-04">
+            <span class="numero">04</span><div class="card-icone">r</div>
+            <h3>Correlação e regressão linear</h3>
+            <p>Coeficiente de Pearson e equação da reta ŷ = a·x + b para estimativas.</p>
+          </a>
+          <a class="card-conteudo" href="#topico-05">
+            <span class="numero">05</span><div class="card-icone">P</div>
+            <h3>Probabilidade e eventos</h3>
+            <p>Complementar, união, interseção de eventos dependentes e tabelas de dupla entrada.</p>
+          </a>
+          <a class="card-conteudo" href="#topico-06">
+            <span class="numero">06</span><div class="card-icone">E(X)</div>
+            <h3>Variáveis aleatórias discretas</h3>
+            <p>Função de probabilidade, esperança matemática, variância e transformações lineares.</p>
+          </a>
+          <a class="card-conteudo" href="#topico-07">
+            <span class="numero">07</span><div class="card-icone">B</div>
+            <h3>Distribuição binomial</h3>
+            <p>Repetições independentes com probabilidade p constante de sucesso ou fracasso.</p>
+          </a>
+          <a class="card-conteudo" href="#topico-08">
+            <span class="numero">08</span><div class="card-icone">λ</div>
+            <h3>Distribuição de Poisson</h3>
+            <p>Ocorrências em intervalos contínuos e aproximação da binomial para n grande.</p>
+          </a>
+          <a class="card-conteudo" href="#topico-09">
+            <span class="numero">09</span><div class="card-icone">Z</div>
+            <h3>Distribuição normal</h3>
+            <p>Padronização pela curva normal padrão Z e cálculo de probabilidades em intervalos.</p>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="trilha-detalhada secao container">
+      <!-- TÓPICO 01 -->
+      <article class="topico-bloco" id="topico-01">
+        <div class="topico-cabecalho">
+          <span class="sobretitulo">01 · ESTATÍSTICA DESCRITIVA</span>
+          <h2>Distribuição de frequências com a regra de Sturges</h2>
+          <p>Quando temos dezenas de números soltos, fica difícil enxergar padrões. A tabela de frequências resolve isso: separamos os valores em faixas, chamadas classes, e contamos quantos caem em cada uma para visualizar onde os dados se concentram.</p>
+        </div>
+
+        <div class="topico-grid">
+          <div class="explicacao-box">
+            <h3>Como montar a tabela</h3>
+            <ol class="passos-lista">
+              <li>
+                <strong>Calcule a amplitude total</strong>, que é a distância entre o maior e o menor valor:
+                <div class="formula-box">AT = x<sub>máx</sub> − x<sub>mín</sub></div>
+              </li>
+              <li>
+                <strong>Descubra quantas classes usar.</strong> A regra de Sturges dá esse número a partir do tamanho da amostra <em>n</em>:
+                <div class="formula-box">k = 1 + 3,322 · log<sub>10</sub>(n)</div>
+              </li>
+              <li>
+                <strong>Calcule a largura de cada classe</strong> dividindo a amplitude pelo número de classes. Arredonde para cima, senão o maior valor pode ficar de fora:
+                <div class="formula-box">h = AT ÷ k</div>
+              </li>
+              <li>
+                <strong>Escreva as classes no formato L<sub>i</sub> |— L<sub>s</sub>.</strong> O símbolo indica que o limite inferior entra na classe e o superior não. Depois é só contar.
+              </li>
+            </ol>
+            <p class="texto-apoio">Além da contagem <strong>f<sub>i</sub></strong> (frequência absoluta), a tabela traz o ponto médio da classe <strong>x<sub>i</sub></strong>, a frequência relativa <strong>fr</strong> (f<sub>i</sub> dividido por n) e a frequência acumulada <strong>Fac</strong>, que soma as contagens de cima para baixo.</p>
+          </div>
+
+          <div class="exemplo-card">
+            <span class="exemplo-etiqueta">EXEMPLO RESOLVIDO</span>
+            <h3>Notas de 30 estudantes em uma prova de Lógica</h3>
+            <p class="dados-brutos"><strong>Dados:</strong> 45, 62, 58, 71, 21, 68, 55, 74, 81, 88, 31, 52, 64, 60, 85, 59, 48, 76, 69, 63, 28, 57, 54, 79, 94, 66, 61, 91, 56, 65.</p>
+            <ol class="passos-resolucao">
+              <li>Temos n = 30, a menor nota é 21 e a maior é 94. Então <strong>AT = 94 − 21 = 73</strong>.</li>
+              <li>k = 1 + 3,322 · log(30) = 1 + 3,322 · 1,4771 ≈ 5,91. Usamos <strong>6 classes</strong>.</li>
+              <li>h = 73 ÷ 6 ≈ 12,17. Arredondando para cima, cada classe tem <strong>largura 13</strong>.</li>
+              <li>Começando no menor valor: 21 |— 34, 34 |— 47, e assim por diante até cobrir o 94.</li>
+            </ol>
+
+            <div class="tabela-wrapper">
+              <table>
+                <thead>
+                  <tr>
+                    <th>Classe</th>
+                    <th>f<sub>i</sub></th>
+                    <th>x<sub>i</sub></th>
+                    <th>fr (%)</th>
+                    <th>Fac</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr><td>21 |— 34</td><td>3</td><td>27,5</td><td>10,0</td><td>3</td></tr>
+                  <tr><td>34 |— 47</td><td>1</td><td>40,5</td><td>3,3</td><td>4</td></tr>
+                  <tr><td>47 |— 60</td><td>8</td><td>53,5</td><td>26,7</td><td>12</td></tr>
+                  <tr><td>60 |— 73</td><td>10</td><td>66,5</td><td>33,3</td><td>22</td></tr>
+                  <tr><td>73 |— 86</td><td>5</td><td>79,5</td><td>16,7</td><td>27</td></tr>
+                  <tr><td>86 |— 99</td><td>3</td><td>92,5</td><td>10,0</td><td>30</td></tr>
+                </tbody>
+                <tfoot>
+                  <tr><td>Total</td><td>30</td><td>—</td><td>100</td><td>—</td></tr>
+                </tfoot>
+              </table>
+            </div>
+            <div class="conclusao-exemplo"><strong>Lendo a tabela:</strong> 33,3% dos estudantes tiraram notas entre 60 e 73 pontos.</div>
+          </div>
+        </div>
+      </article>
+
+      <!-- TÓPICO 02 -->
+      <article class="topico-bloco" id="topico-02">
+        <div class="topico-cabecalho">
+          <span class="sobretitulo">02 · ESTATÍSTICA DESCRITIVA</span>
+          <h2>Histograma e polígono de frequências</h2>
+          <p>Com a tabela pronta, podemos desenhar a distribuição e enxergar o formato dos dados de uma só vez.</p>
+        </div>
+
+        <div class="topico-grid">
+          <div class="explicacao-box">
+            <h3>Como construir os gráficos</h3>
+            <p class="texto-apoio">No <strong>histograma</strong>, cada classe vira uma barra. A base da barra corresponde ao intervalo da classe e a altura é a frequência <em>f<sub>i</sub></em>. As barras ficam encostadas porque uma classe termina exatamente onde a próxima começa.</p>
+            <p class="texto-apoio">O <strong>polígono de frequências</strong> é uma linha que liga os pontos médios (<em>x<sub>i</sub></em>) no topo de cada barra. Para a linha começar e terminar no eixo horizontal, acrescentamos uma classe fictícia antes da primeira e outra depois da última, ambas com frequência zero.</p>
+          </div>
+
+          <div class="exemplo-card">
+            <span class="exemplo-etiqueta">EXEMPLO RESOLVIDO</span>
+            <h3>Gráficos das notas dos 30 estudantes</h3>
+            <div class="svg-container">
+              <svg viewBox="0 0 460 220" role="img" aria-label="Histograma e polígono de frequências das 30 notas">
+                <!-- Eixos -->
+                <line x1="45" y1="180" x2="435" y2="180" stroke="#cbd8e4" stroke-width="1.5"/>
+                <line x1="45" y1="20" x2="45" y2="180" stroke="#cbd8e4" stroke-width="1.5"/>
+                <!-- Linhas de grade (escala: 1 unidade = 13px; topo 10 -> y=50) -->
+                <line x1="45" y1="154" x2="435" y2="154" stroke="#edf3f8" stroke-dasharray="3,3"/>
+                <line x1="45" y1="128" x2="435" y2="128" stroke="#edf3f8" stroke-dasharray="3,3"/>
+                <line x1="45" y1="102" x2="435" y2="102" stroke="#edf3f8" stroke-dasharray="3,3"/>
+                <line x1="45" y1="76" x2="435" y2="76" stroke="#edf3f8" stroke-dasharray="3,3"/>
+                <line x1="45" y1="50" x2="435" y2="50" stroke="#edf3f8" stroke-dasharray="3,3"/>
+                <!-- Rótulos Y -->
+                <text x="36" y="184" font-size="10" fill="#66788a" text-anchor="end">0</text>
+                <text x="36" y="158" font-size="10" fill="#66788a" text-anchor="end">2</text>
+                <text x="36" y="132" font-size="10" fill="#66788a" text-anchor="end">4</text>
+                <text x="36" y="106" font-size="10" fill="#66788a" text-anchor="end">6</text>
+                <text x="36" y="80" font-size="10" fill="#66788a" text-anchor="end">8</text>
+                <text x="36" y="54" font-size="10" fill="#66788a" text-anchor="end">10</text>
+                <!-- Barras Histograma (f = 3, 1, 8, 10, 5, 3; altura = f * 13) -->
+                <rect x="90" y="141" width="45" height="39" fill="#a9cce7" stroke="#2878b5" stroke-width="1"/>
+                <rect x="135" y="167" width="45" height="13" fill="#a9cce7" stroke="#2878b5" stroke-width="1"/>
+                <rect x="180" y="76" width="45" height="104" fill="#a9cce7" stroke="#2878b5" stroke-width="1"/>
+                <rect x="225" y="50" width="45" height="130" fill="#7bb3de" stroke="#2878b5" stroke-width="1"/>
+                <rect x="270" y="115" width="45" height="65" fill="#a9cce7" stroke="#2878b5" stroke-width="1"/>
+                <rect x="315" y="141" width="45" height="39" fill="#a9cce7" stroke="#2878b5" stroke-width="1"/>
+                <!-- Polígono de Frequências -->
+                <polyline points="67.5,180 112.5,141 157.5,167 202.5,76 247.5,50 292.5,115 337.5,141 382.5,180" fill="none" stroke="#173d69" stroke-width="2.5"/>
+                <circle cx="67.5" cy="180" r="3.5" fill="#173d69"/>
+                <circle cx="112.5" cy="141" r="3.5" fill="#173d69"/>
+                <circle cx="157.5" cy="167" r="3.5" fill="#173d69"/>
+                <circle cx="202.5" cy="76" r="3.5" fill="#173d69"/>
+                <circle cx="247.5" cy="50" r="3.5" fill="#173d69"/>
+                <circle cx="292.5" cy="115" r="3.5" fill="#173d69"/>
+                <circle cx="337.5" cy="141" r="3.5" fill="#173d69"/>
+                <circle cx="382.5" cy="180" r="3.5" fill="#173d69"/>
+                <!-- Rótulos X (pontos médios) -->
+                <text x="67.5" y="196" font-size="9" fill="#66788a" text-anchor="middle">14,5</text>
+                <text x="112.5" y="196" font-size="9" fill="#66788a" text-anchor="middle">27,5</text>
+                <text x="157.5" y="196" font-size="9" fill="#66788a" text-anchor="middle">40,5</text>
+                <text x="202.5" y="196" font-size="9" fill="#66788a" text-anchor="middle">53,5</text>
+                <text x="247.5" y="196" font-size="9" fill="#173d69" font-weight="bold" text-anchor="middle">66,5</text>
+                <text x="292.5" y="196" font-size="9" fill="#66788a" text-anchor="middle">79,5</text>
+                <text x="337.5" y="196" font-size="9" fill="#66788a" text-anchor="middle">92,5</text>
+                <text x="382.5" y="196" font-size="9" fill="#66788a" text-anchor="middle">105,5</text>
+              </svg>
+            </div>
+            <p class="texto-apoio">As barras formam o histograma. A linha com pontos é o polígono, que fecha em <strong>x = 14,5</strong> e <strong>x = 105,5</strong> com frequência zero.</p>
+            <div class="conclusao-exemplo">O pico concentra-se na faixa de 60 a 73 pontos (ponto médio 66,5), com distribuição praticamente simétrica em torno do centro.</div>
+          </div>
+        </div>
+      </article>
+
+      <!-- TÓPICO 03 -->
+      <article class="topico-bloco" id="topico-03">
+        <div class="topico-cabecalho">
+          <span class="sobretitulo">03 · ESTATÍSTICA DESCRITIVA</span>
+          <h2>Média, variância, desvio-padrão e coeficiente de variação</h2>
+          <p>A média indica o centro dos dados. A variância e o desvio-padrão mostram o quanto os valores se afastam dessa média. O coeficiente de variação (CV) expressa esse afastamento em porcentagem, permitindo comparar conjuntos com unidades ou escalas diferentes.</p>
+        </div>
+
+        <div class="topico-grid">
+          <div class="explicacao-box">
+            <h3>Fórmulas para dados agrupados em classes</h3>
+            <div class="formula-lista">
+              <div class="formula-box"><strong>Média:</strong> x̄ = Σ(f<sub>i</sub> · x<sub>i</sub>) ÷ n</div>
+              <div class="formula-box"><strong>Variância (amostra):</strong> s² = Σ f<sub>i</sub>(x<sub>i</sub> − x̄)² ÷ (n − 1)</div>
+              <div class="formula-box"><strong>Desvio-padrão:</strong> s = √s²</div>
+              <div class="formula-box"><strong>Coef. de variação:</strong> CV = (s ÷ x̄) · 100%</div>
+            </div>
+            <p class="texto-apoio">Se os dados representarem a população inteira, divida por <em>n</em> em vez de <em>n − 1</em>. Como as 30 notas formam uma amostra, dividimos por <em>n − 1 = 29</em>.</p>
+            <div class="destaque-nota">
+              <strong>Para interpretar o CV:</strong> até 15% a dispersão é baixa, entre 15% e 30% é média, e acima de 30% é alta.
+            </div>
+          </div>
+
+          <div class="exemplo-card">
+            <span class="exemplo-etiqueta">EXEMPLO RESOLVIDO</span>
+            <h3>Medidas da tabela das 30 notas</h3>
+            <div class="tabela-wrapper">
+              <table>
+                <thead>
+                  <tr>
+                    <th>Classe</th>
+                    <th>f<sub>i</sub></th>
+                    <th>x<sub>i</sub></th>
+                    <th>f<sub>i</sub>·x<sub>i</sub></th>
+                    <th>x<sub>i</sub> − x̄</th>
+                    <th>f<sub>i</sub>(x<sub>i</sub> − x̄)²</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr><td>21 |— 34</td><td>3</td><td>27,5</td><td>82,5</td><td>−35,53</td><td>3787,14</td></tr>
+                  <tr><td>34 |— 47</td><td>1</td><td>40,5</td><td>40,5</td><td>−22,53</td><td>507,60</td></tr>
+                  <tr><td>47 |— 60</td><td>8</td><td>53,5</td><td>428,0</td><td>−9,53</td><td>726,57</td></tr>
+                  <tr><td>60 |— 73</td><td>10</td><td>66,5</td><td>665,0</td><td>3,47</td><td>120,41</td></tr>
+                  <tr><td>73 |— 86</td><td>5</td><td>79,5</td><td>397,5</td><td>16,47</td><td>1356,30</td></tr>
+                  <tr><td>86 |— 99</td><td>3</td><td>92,5</td><td>277,5</td><td>29,47</td><td>2605,44</td></tr>
+                </tbody>
+                <tfoot>
+                  <tr><td>Σ</td><td>30</td><td>—</td><td>1891,0</td><td>—</td><td>9103,46</td></tr>
+                </tfoot>
+              </table>
+            </div>
+            <ol class="passos-resolucao">
+              <li><strong>Média:</strong> x̄ = 1891 ÷ 30 ≈ <strong>63,03</strong> pontos.</li>
+              <li><strong>Variância:</strong> s² = 9103,46 ÷ 29 ≈ <strong>313,91</strong>.</li>
+              <li><strong>Desvio-padrão:</strong> s = √313,91 ≈ <strong>17,72</strong> pontos.</li>
+              <li><strong>CV:</strong> (17,72 ÷ 63,03) · 100 ≈ <strong>28,1%</strong>. Como está entre 15% e 30%, a dispersão é média.</li>
+            </ol>
+          </div>
+        </div>
+      </article>
+
+      <!-- TÓPICO 04 -->
+      <article class="topico-bloco" id="topico-04">
+        <div class="topico-cabecalho">
+          <span class="sobretitulo">04 · RELAÇÃO ENTRE VARIÁVEIS</span>
+          <h2>Correlação e regressão linear</h2>
+          <p>Quando temos duas variáveis, x e y, queremos saber se uma varia acompanhando a outra. O diagrama de dispersão exibe os pares num gráfico de pontos. O coeficiente de correlação de Pearson (r) mede o grau de alinhamento linear, e a reta de regressão permite estimar valores de y.</p>
+        </div>
+
+        <div class="topico-grid">
+          <div class="explicacao-box">
+            <h3>Fórmulas</h3>
+            <div class="formula-lista">
+              <div class="formula-box"><strong>r</strong> = [nΣxy − ΣxΣy] ÷ √{[nΣx² − (Σx)²] · [nΣy² − (Σy)²]}</div>
+              <div class="formula-box"><strong>ŷ</strong> = a·x + b</div>
+              <div class="formula-box"><strong>a</strong> = [nΣxy − ΣxΣy] ÷ [nΣx² − (Σx)²]</div>
+              <div class="formula-box"><strong>b</strong> = ȳ − a·x̄</div>
+            </div>
+            <p class="texto-apoio">O valor de <strong>r</strong> fica sempre entre −1 e 1. Perto de 1, as duas variáveis crescem juntas. Perto de −1, quando uma sobe a outra cai. Perto de 0, não há relação linear.</p>
+          </div>
+
+          <div class="exemplo-card">
+            <span class="exemplo-etiqueta">EXEMPLO RESOLVIDO</span>
+            <h3>Vendas anuais de uma loja de 2019 a 2025 (mil unid.)</h3>
+            <p class="texto-apoio">Para simplificar os cálculos, adotamos <strong>x = ano − 2022</strong>. Assim x varia de −3 a 3 e Σx = 0, zerando diversos termos das fórmulas.</p>
+            <div class="tabela-wrapper">
+              <table>
+                <thead>
+                  <tr>
+                    <th>Ano</th>
+                    <th>x</th>
+                    <th>y</th>
+                    <th>x·y</th>
+                    <th>x²</th>
+                    <th>y²</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr><td>2019</td><td>−3</td><td>18</td><td>−54</td><td>9</td><td>324</td></tr>
+                  <tr><td>2020</td><td>−2</td><td>21</td><td>−42</td><td>4</td><td>441</td></tr>
+                  <tr><td>2021</td><td>−1</td><td>23</td><td>−23</td><td>1</td><td>529</td></tr>
+                  <tr><td>2022</td><td>0</td><td>26</td><td>0</td><td>0</td><td>676</td></tr>
+                  <tr><td>2023</td><td>1</td><td>28</td><td>28</td><td>1</td><td>784</td></tr>
+                  <tr><td>2024</td><td>2</td><td>31</td><td>62</td><td>4</td><td>961</td></tr>
+                  <tr><td>2025</td><td>3</td><td>35</td><td>105</td><td>9</td><td>1225</td></tr>
+                </tbody>
+                <tfoot>
+                  <tr><td>Σ</td><td>0</td><td>182</td><td>76</td><td>28</td><td>4940</td></tr>
+                </tfoot>
+              </table>
+            </div>
+            <ol class="passos-resolucao">
+              <li>Com n = 7: nΣxy − ΣxΣy = 7·76 − 0 = 532; nΣx² − (Σx)² = 7·28 = 196; nΣy² − (Σy)² = 7·4940 − 182² = 1456.</li>
+              <li>r = 532 ÷ √(196 · 1456) = 532 ÷ 534,21 ≈ <strong>0,9959</strong>. Correlação positiva e muito forte.</li>
+              <li>a = 532 ÷ 196 ≈ 2,71 e b = ȳ − a·x̄ = (182 ÷ 7) − 0 = 26, logo <strong>ŷ = 2,71x + 26</strong>.</li>
+              <li>Para projetar 2026: x = 2026 − 2022 = 4, então ŷ = 2,71·4 + 26 = <strong>36,84 mil unid.</strong></li>
+            </ol>
+          </div>
+        </div>
+      </article>
+
+      <!-- TÓPICO 05 -->
+      <article class="topico-bloco" id="topico-05">
+        <div class="topico-cabecalho">
+          <span class="sobretitulo">05 · PROBABILIDADE</span>
+          <h2>Probabilidade e eventos</h2>
+          <p>Probabilidade mede a chance de um evento ocorrer, variando de 0 a 1. Quando todos os resultados são igualmente prováveis, calculamos: <strong>P(A) = casos favoráveis ÷ casos possíveis</strong>.</p>
+        </div>
+
+        <div class="topico-grid">
+          <div class="explicacao-box">
+            <h3>Regras principais</h3>
+            <div class="formula-lista">
+              <div class="formula-box"><strong>Complementar:</strong> P(não A) = 1 − P(A)</div>
+              <div class="formula-box"><strong>União (ou):</strong> P(A ∪ B) = P(A) + P(B) − P(A ∩ B)</div>
+              <div class="formula-box"><strong>Interseção (e), eventos dependentes:</strong> P(A ∩ B) = P(A) · P(B | A)</div>
+            </div>
+            <p class="texto-apoio">Quando A e B não podem acontecer simultaneamente (eventos mutuamente exclusivos), P(A ∩ B) = 0 e a união resume-se à soma direta.</p>
+
+            <div class="sub-exemplo">
+              <span class="exemplo-etiqueta">EXEMPLO 2 · SEM REPOSIÇÃO</span>
+              <h4>Urna com 12 fichas, 4 premiadas, 2 retiradas seguidas</h4>
+              <p class="texto-apoio">As fichas são retiradas uma por vez sem devolução. Para ganhar duas vezes, você precisa acertar a primeira (A<sub>1</sub>) <em>e</em> a segunda (A<sub>2</sub>).</p>
+              <ol class="passos-resolucao">
+                <li>P(A<sub>1</sub>) = 4/12.</li>
+                <li>Se a primeira foi premiada, restam 11 fichas e 3 premiadas: P(A<sub>2</sub> | A<sub>1</sub>) = 3/11.</li>
+                <li>P(A<sub>1</sub> ∩ A<sub>2</sub>) = 4/12 · 3/11 = 12/132 = <strong>1/11</strong>.</li>
+              </ol>
+            </div>
+          </div>
+
+          <div class="exemplo-card">
+            <span class="exemplo-etiqueta">EXEMPLO RESOLVIDO</span>
+            <h3>40 colaboradores por turno e transporte utilizado</h3>
+            <p class="texto-apoio">Comece somando cada linha e cada coluna. Os totais marginais resolvem a maioria das perguntas.</p>
+            <div class="tabela-wrapper">
+              <table>
+                <thead>
+                  <tr>
+                    <th>Turno</th>
+                    <th>Ônibus</th>
+                    <th>Metrô</th>
+                    <th>Carro</th>
+                    <th>Total</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr><td>Manhã</td><td>9</td><td>7</td><td>4</td><td>20</td></tr>
+                  <tr><td>Tarde</td><td>5</td><td>6</td><td>3</td><td>14</td></tr>
+                  <tr><td>Noite</td><td>2</td><td>1</td><td>3</td><td>6</td></tr>
+                </tbody>
+                <tfoot>
+                  <tr><td>Total</td><td>16</td><td>14</td><td>10</td><td>40</td></tr>
+                </tfoot>
+              </table>
+            </div>
+            <ol class="passos-resolucao">
+              <li>Trabalhar de manhã: 20/40 = <strong>1/2</strong></li>
+              <li>Não usar ônibus (complementar): 1 − 16/40 = 24/40 = <strong>3/5</strong></li>
+              <li>Não usar metrô nem carro (mesmo que ônibus): 16/40 = <strong>2/5</strong></li>
+              <li>Trabalhar à noite: 6/40 = <strong>3/20</strong></li>
+              <li>Manhã ou tarde (mutuamente exclusivos): (20 + 14)/40 = 34/40 = <strong>17/20</strong></li>
+              <li>Ônibus e manhã (célula da tabela): <strong>9/40</strong></li>
+              <li>Metrô e tarde: 6/40 = <strong>3/20</strong></li>
+              <li>Carro e noite: <strong>3/40</strong></li>
+            </ol>
+          </div>
+        </div>
+      </article>
+
+      <!-- TÓPICO 06 -->
+      <article class="topico-bloco" id="topico-06">
+        <div class="topico-cabecalho">
+          <span class="sobretitulo">06 · VARIÁVEIS ALEATÓRIAS</span>
+          <h2>Variáveis aleatórias discretas: esperança e variância</h2>
+          <p>Uma variável aleatória X associa um número a cada resultado possível de um experimento. Ela é discreta quando seus valores podem ser contados: 0, 1, 2 e assim por diante. A função de probabilidade lista cada valor com sua respectiva chance, somando sempre 1.</p>
+        </div>
+
+        <div class="topico-grid">
+          <div class="explicacao-box">
+            <h3>Fórmulas e propriedades</h3>
+            <div class="formula-lista">
+              <div class="formula-box"><strong>Esperança:</strong> E(X) = Σ x · P(x)</div>
+              <div class="formula-box"><strong>Variância:</strong> Var(X) = E(X²) − [E(X)]², com E(X²) = Σ x² · P(x)</div>
+              <div class="formula-box"><strong>Desvio-padrão:</strong> σ = √Var(X)</div>
+            </div>
+            <p class="texto-apoio">A esperança corresponde à média teórica esperada ao repetir o experimento muitas vezes.</p>
+            <h3>Propriedades (a e b são constantes)</h3>
+            <div class="formula-lista">
+              <div class="formula-box">E(aX + b) = a·E(X) + b</div>
+              <div class="formula-box">Var(aX + b) = a²·Var(X)</div>
+            </div>
+            <p class="texto-apoio">Na variância a constante <em>b</em> desaparece, pois somar um valor fixo desloca a média, mas não altera a dispersão dos dados.</p>
+          </div>
+
+          <div class="exemplo-card">
+            <span class="exemplo-etiqueta">EXEMPLO RESOLVIDO</span>
+            <h3>Dois servidores e o número de sistemas ativos</h3>
+            <p class="texto-apoio">O servidor A opera sem falhas com probabilidade 4/5 (falha 1/5). O servidor B opera sem falhas com probabilidade 3/4 (falha 1/4). X representa quantos servidores estão ativos simultaneamente.</p>
+            <div class="tabela-wrapper">
+              <table>
+                <thead>
+                  <tr>
+                    <th>x</th>
+                    <th>Como acontece</th>
+                    <th>P(X = x)</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr><td>0</td><td>ambos falham: 1/5 · 1/4</td><td>1/20 = 0,05</td></tr>
+                  <tr><td>1</td><td>A ativo e B falha, ou A falha e B ativo: 4/5·1/4 + 1/5·3/4</td><td>7/20 = 0,35</td></tr>
+                  <tr><td>2</td><td>ambos ativos: 4/5 · 3/4</td><td>12/20 = 0,60</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <ol class="passos-resolucao">
+              <li>X assume os valores 0, 1 ou 2. Como os servidores são independentes, multiplicamos as probabilidades.</li>
+              <li>P(0 &lt; X ≤ 2) = P(1) + P(2) = 0,35 + 0,60 = <strong>0,95</strong> e P(X &gt; 1) = P(2) = <strong>0,60</strong>.</li>
+              <li>E(X) = 0·0,05 + 1·0,35 + 2·0,60 = <strong>1,55</strong>.</li>
+              <li>E(X²) = 1·0,35 + 4·0,60 = 2,75, logo Var(X) = 2,75 − (1,55)² = <strong>0,3475</strong> e σ ≈ <strong>0,5895</strong>.</li>
+              <li>E(4X) = 4 · 1,55 = <strong>6,20</strong> e E(2X + 5) = 2 · 1,55 + 5 = <strong>8,10</strong>.</li>
+              <li>Var(4X) = 16 · 0,3475 = <strong>5,56</strong> e Var(2X − 7) = 4 · 0,3475 = <strong>1,39</strong>.</li>
+            </ol>
+          </div>
+        </div>
+      </article>
+
+      <!-- TÓPICO 07 -->
+      <article class="topico-bloco" id="topico-07">
+        <div class="topico-cabecalho">
+          <span class="sobretitulo">07 · DISTRIBUIÇÕES DISCRETAS</span>
+          <h2>Distribuição binomial</h2>
+          <p>Aplicamos a binomial quando um experimento se repete n vezes de forma independente e cada tentativa possui apenas dois resultados: sucesso ou fracasso, com probabilidade p constante. X conta o total de sucessos.</p>
+        </div>
+
+        <div class="topico-grid">
+          <div class="explicacao-box">
+            <h3>Fórmulas</h3>
+            <div class="formula-lista">
+              <div class="formula-box"><strong>P(X = k)</strong> = C(n, k) · p<sup>k</sup> · (1 − p)<sup>n − k</sup></div>
+              <div class="formula-box"><strong>C(n, k)</strong> = n! ÷ [k!(n − k)!]</div>
+              <div class="formula-box"><strong>E(X)</strong> = n·p &nbsp;|&nbsp; <strong>Var(X)</strong> = n·p·(1 − p)</div>
+            </div>
+          </div>
+
+          <div class="exemplo-card">
+            <span class="exemplo-etiqueta">EXEMPLO RESOLVIDO</span>
+            <h3>15 pedidos online, 10% com embalagem avariada</h3>
+            <p class="texto-apoio">Temos n = 15. Definindo sucesso como "embalagem avariada", p = 0,1.</p>
+            <ol class="passos-resolucao">
+              <li>
+                <strong>No máximo dois pedidos avariados:</strong> P(X ≤ 2) = P(0) + P(1) + P(2)<br>
+                P(0) = 0,9<sup>15</sup> ≈ 0,2059<br>
+                P(1) = 15 · 0,1 · 0,9<sup>14</sup> ≈ 0,3432<br>
+                P(2) = 105 · 0,1² · 0,9<sup>13</sup> ≈ 0,2669<br>
+                Somando, obtemos <strong>≈ 0,8160</strong> (81,6%).
+              </li>
+              <li>
+                <strong>Esperança e variância:</strong> E(X) = 15 · 0,1 = <strong>1,5</strong> pedido e Var(X) = 15 · 0,1 · 0,9 = <strong>1,35</strong>.
+              </li>
+            </ol>
+          </div>
+        </div>
+      </article>
+
+      <!-- TÓPICO 08 -->
+      <article class="topico-bloco" id="topico-08">
+        <div class="topico-cabecalho">
+          <span class="sobretitulo">08 · DISTRIBUIÇÕES DISCRETAS</span>
+          <h2>Distribuição de Poisson</h2>
+          <p>A distribuição de Poisson modela o número de ocorrências em um intervalo contínuo (tempo, área ou volume) quando conhecemos a taxa média λ desse intervalo. Chamados por hora, falhas por metro de cabo e erros por página são exemplos clássicos.</p>
+        </div>
+
+        <div class="topico-grid">
+          <div class="explicacao-box">
+            <h3>Fórmulas</h3>
+            <div class="formula-lista">
+              <div class="formula-box"><strong>P(X = k)</strong> = e<sup>−λ</sup> · λ<sup>k</sup> ÷ k!</div>
+              <div class="formula-box"><strong>E(X)</strong> = λ &nbsp;|&nbsp; <strong>Var(X)</strong> = λ &nbsp;|&nbsp; <strong>σ</strong> = √λ</div>
+            </div>
+            <p class="texto-apoio">Ela também aproxima a binomial quando <em>n</em> é grande e <em>p</em> é pequeno, utilizando <strong>λ = n·p</strong>.</p>
+
+            <div class="sub-exemplo">
+              <span class="exemplo-etiqueta">EXEMPLO 2 · APROXIMAÇÃO DA BINOMIAL</span>
+              <h4>0,5% de chips defeituosos, lote com 40 unidades</h4>
+              <p class="texto-apoio">Com n = 40 e p = 0,005, aplicamos Poisson com <strong>λ = 40 · 0,005 = 0,2</strong>.</p>
+              <ol class="passos-resolucao">
+                <li>Nenhum defeituoso: P(0) = e<sup>−0,2</sup> ≈ <strong>0,8187</strong>.</li>
+                <li>Exatamente um defeituoso: P(1) = e<sup>−0,2</sup> · 0,2 ≈ <strong>0,1637</strong>.</li>
+              </ol>
+              <p class="texto-apoio">O cálculo exato pela binomial daria 0,8183 e 0,1645, mostrando excelente precisão com muito menos conta.</p>
+            </div>
+          </div>
+
+          <div class="exemplo-card">
+            <span class="exemplo-etiqueta">EXEMPLO RESOLVIDO</span>
+            <h3>Média de 4 chamados por hora no suporte técnico</h3>
+            <ol class="passos-resolucao">
+              <li><strong>Exatamente 2 chamados:</strong> P(X = 2) = e<sup>−4</sup> · 4² ÷ 2! = 0,018316 · 16 ÷ 2 ≈ <strong>0,1465</strong>.</li>
+              <li><strong>No máximo 2 chamados:</strong> P(X ≤ 2) = P(0) + P(1) + P(2) = 0,0183 + 0,0733 + 0,1465 ≈ <strong>0,2381</strong>.</li>
+              <li><strong>Esperança e desvio-padrão:</strong> E(X) = λ = <strong>4</strong> e σ = √4 = <strong>2</strong> chamados.</li>
+            </ol>
+          </div>
+        </div>
+      </article>
+
+      <!-- TÓPICO 09 -->
+      <article class="topico-bloco" id="topico-09">
+        <div class="topico-cabecalho">
+          <span class="sobretitulo">09 · DISTRIBUIÇÕES CONTÍNUAS</span>
+          <h2>Distribuição normal</h2>
+          <p>A normal possui formato de sino simétrico em torno da média μ, com abertura definida pelo desvio-padrão σ. Por ser uma variável contínua, calculamos probabilidades associadas a intervalos, que correspondem à área sob a curva.</p>
+        </div>
+
+        <div class="topico-grid">
+          <div class="explicacao-box">
+            <h3>Normal padrão Z</h3>
+            <p class="texto-apoio">Para consultar a tabela, convertemos X na variável normal padrão Z (média 0 e desvio 1):</p>
+            <div class="formula-box"><strong>z</strong> = (x − μ) ÷ σ</div>
+            <p class="texto-apoio">A tabela padrão informa a área entre 0 e z. Valores frequentes de referência:</p>
+            <div class="destaque-nota">
+              <strong>z = 1</strong> → 0,3413 &nbsp;•&nbsp; <strong>z = 2</strong> → 0,4772<br>
+              <strong>z = 2,5</strong> → 0,4938 &nbsp;•&nbsp; <strong>z = 3</strong> → 0,4987
+            </div>
+
+            <div class="sub-exemplo">
+              <span class="exemplo-etiqueta">EXEMPLO 2 · CONTROLE DE QUALIDADE</span>
+              <h4>Peso de pacotes N(100g, 8²), limite máximo de 120g</h4>
+              <p class="texto-apoio">Queremos saber a chance de um pacote ultrapassar 120g, ou seja, P(X &gt; 120). Calculamos z = (120 − 100)/8 = <strong>2,5</strong>.</p>
+              <ol class="passos-resolucao">
+                <li>P(X &lt; 120) = 0,5 + 0,4938 = 0,9938 = 99,38%.</li>
+                <li>P(X &gt; 120) = 0,5 − 0,4938 = 0,0062 = <strong>0,62%</strong>.</li>
+              </ol>
+              <p class="texto-apoio">Apenas 0,62% dos pacotes excedem o peso limite de 120g.</p>
+            </div>
+          </div>
+
+          <div class="exemplo-card">
+            <span class="exemplo-etiqueta">EXEMPLO RESOLVIDO</span>
+            <h3>Tempo de entrega normal com média 30 min e desvio 5 min</h3>
+            <ol class="passos-resolucao">
+              <li><strong>P(30 &lt; X &lt; 35):</strong> z vai de 0 a (35 − 30)/5 = 1. Área = <strong>0,3413</strong> (34,13%).</li>
+              <li><strong>P(25 &lt; X &lt; 40):</strong> z vai de −1 a 2. Área = 0,3413 + 0,4772 = <strong>0,8185</strong> (81,85%).</li>
+              <li><strong>P(20 &lt; X &lt; 45):</strong> z vai de −2 a 3. Área = 0,4772 + 0,4987 = <strong>0,9759</strong> (97,59%).</li>
+            </ol>
+            <div class="conclusao-exemplo">Sempre que o intervalo atravessar a média μ, somamos as áreas correspondentes a cada lado da curva.</div>
+          </div>
+        </div>
+      </article>
+
+            <!-- DESAFIO FINAL (WEBQUEST) -->
+      <article class="topico-bloco" id="desafio">
+        <div class="topico-cabecalho">
+          <span class="sobretitulo">MISSÃO PRÁTICA · WEBQUEST</span>
+          <h2>Desafio Final: Otimização de Servidores e SLA</h2>
+          <p>Chegou a hora de aplicar os conceitos dos 9 tópicos em um problema real de infraestrutura de TI. Leia o cenário abaixo, realize os cálculos com sua equipe e apresente o parecer técnico na próxima aula.</p>
+        </div>
+
+        <div class="topico-grid">
+          <div class="explicacao-box">
+            <h3>O Cenário</h3>
+            <p class="texto-apoio">Você faz parte da equipe de Engenharia de Dados de uma plataforma de streaming. Durante o horário de pico, o sistema precisa garantir um tempo de resposta rápido para não perder assinantes (acordo de nível de serviço - SLA).</p>
+            <p class="texto-apoio">O monitoramento da última semana revelou dois dados críticos:</p>
+            <ol class="passos-lista">
+              <li>
+                <strong>Tempo de resposta da API:</strong> Segue uma distribuição <strong>Normal</strong> com média μ = 180 ms e desvio-padrão σ = 25 ms. O limite máximo tolerado pelo cliente antes de travar o vídeo é de <strong>230 ms</strong>.
+              </li>
+              <li>
+                <strong>Falhas críticas no banco de dados:</strong> Ocorrem a uma taxa média de <strong>λ = 1,5 falha por hora</strong> (distribuição de Poisson).
+              </li>
+            </ol>
+          </div>
+
+          <div class="exemplo-card">
+            <span class="exemplo-etiqueta">SUA TAREFA</span>
+            <h3>Relatório de Estabilidade do Sistema</h3>
+            <p class="texto-apoio">Utilizando as fórmulas apresentadas neste guia, responda aos três questionamentos abaixo para decidir se a empresa precisa investir em novos servidores:</p>
+            <ol class="passos-resolucao">
+              <li><strong>Risco de lentidão (Tópico 09):</strong> Qual é a probabilidade de uma requisição ultrapassar o limite de 230 ms? (Use a tabela Z).</li>
+              <li><strong>Estabilidade do banco (Tópico 08):</strong> Qual é a probabilidade de ocorrerem <strong>zero falhas</strong> críticas durante uma transmissão ao vivo de 1 hora?</li>
+              <li><strong>Tomada de decisão:</strong> Se o contrato exige que menos de 3% das requisições passem de 230 ms, a infraestrutura atual atende ao contrato ou precisa de upgrade? Justifique.</li>
+            </ol>
+
+            <details class="destaque-nota" style="cursor: pointer; margin-top: 1rem;">
+              <summary><strong>Clique aqui para conferir o gabarito</strong></summary>
+              <p style="margin-top: 0.5rem; margin-bottom: 0;">
+                <strong>1. Normal:</strong> z = (230 − 180) ÷ 25 = 2,0. P(X &gt; 230) = 0,5 − 0,4772 = <strong>0,0228 (2,28%)</strong>.<br>
+                <strong>2. Poisson:</strong> P(X = 0) = e<sup>−1,5</sup> ≈ <strong>0,2231 (22,31%)</strong>.<br>
+                <strong>3. Decisão:</strong> Como 2,28% é menor que o limite de 3%, o servidor <strong>atende ao contrato</strong> de tempo de resposta, mas o risco de falha no banco é alto (apenas 22,3% de chance de passar 1h sem falhas), exigindo atenção nessa área.
+              </p>
+            </details>
+          </div>
+        </div>
+      </article>
+
+    </section>
+
+    <section class="chamada">
+      <div class="container chamada-conteudo">
+        <div>
+          <span class="sobretitulo">REVISÃO RÁPIDA</span>
+          <h2>Volte ao sumário e pratique cada exercício do início ao fim.</h2>
+        </div>
+        <a class="botao botao-claro" href="#indice">Voltar aos 9 tópicos <span aria-hidden="true">↑</span></a>
+      </div>
+    </section>
+  </main>
+ <footer id="referencias">
+  <div class="container rodape">
+    <div class="rodape-info">
+      <strong>Referências &amp; Autores</strong>
+      <p style="font-size: 0.9em; margin-bottom: 0.5rem;">
+        MORETTIN, P. A.; BUSSAB, W. O. <em>Estatística Básica</em>. Saraiva.<br>
+        TRIOLA, M. F. <em>Introdução à Estatística</em>. LTC.
+      </p>
+      <p><strong>Desenvolvido por:</strong></p>
+      <ul>
+        <li>Miguel Pinto da Silva RA:1430482523001 </li>
+        <li>Giovanni de Souza Silva Stanzione RA: 1430482523017 </li>
+      </ul>
+    </div>
+  </div>
+  <div class="container copyright">
+    Estatística Aplicada · ADS · FATEC · Prof. Luciano O. Condori · 2026
+  </div>
+</footer>
+</body>
+</html>
